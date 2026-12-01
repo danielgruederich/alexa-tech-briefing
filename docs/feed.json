@@ -1,23 +1,23 @@
 [
   {
-    "uid": "urn:uid:daniels-tech-briefing:2026-11-30:0",
-    "updateDate": "2026-11-30T15:53:45.0Z",
+    "uid": "urn:uid:daniels-tech-briefing:2026-12-01:0",
+    "updateDate": "2026-12-01T22:55:38.0Z",
     "titleText": "KI-News",
-    "mainText": "Die wichtigsten KI-Meldungen: Anthropic bremst eigenes KI-Training um mindestens sechs Wochen und fordert Tempolimit per Gesetz. Anthropic verschiebt das Vortraining seiner nächsten Modellgeneration um mindestens sechs Wochen und verlagert über 100 Mitarbeitende in Sicherheitsteams. (The Decoder.) Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia. Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer. (TechCrunch AI.) Quick Docs, Sheets und Slides: AWS startet Büro-Anwendungen für KI-Agenten. AWS startet eigene KI-Office-Tools für Dokumente, Tabellen und Präsentationen. (The Decoder.) Apple strikes deals with news publishers to make Siri AI more useful. As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets. (TechCrunch AI.) Wenn die Prüfsoftware irrt: Ausgezeichneter Autor musste nach KI-Verdacht seine Unschuld beweisen. Nach einem KI-Vorwurf in The Atlantic hat das Caine-Prize-Komitee den Autor Simbarashe Kundizeza entlastet. (The Decoder.)",
+    "mainText": "Die wichtigsten KI-Meldungen: Mistral veröffentlicht offenes Embedding-Modell für Bild- und Videosuche. Mit Mistral Multimodal Embed, intern Clipstral genannt, stellt das französische KI-Unternehmen Mistral ein offenes Embedding-Modell vor, das Bilder, Videos und … (The Decoder.) SpaceX is planning to launch $19 billion of chips into space every year. SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation. (TechCrunch AI.) Google gibt Website-Betreibern detailliertere Einblick in KI-generierten Suchverkehr. Google erweitert die Search Console um vier neue Funktionen: KI-Abfragegruppen mit Impressionsanteilen, Klick- und CTR-Daten für generative KI-Features, … (The Decoder.) Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder. Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's … (TechCrunch AI.) Amazon positioniert neues KI-Modell Ergo als US-Antwort auf Chinas offene Topmodelle. Amazon stellt mit Ergo ein Open-Weight-Modell vor, das sich als US-Antwort auf Chinas dominierende offene KI-Modelle wie Kimi K3.1 Pro positioniert. (The Decoder.)",
     "redirectionUrl": "https://the-decoder.de/"
   },
   {
-    "uid": "urn:uid:daniels-tech-briefing:2026-11-30:1",
-    "updateDate": "2026-11-30T15:53:45.0Z",
+    "uid": "urn:uid:daniels-tech-briefing:2026-12-01:1",
+    "updateDate": "2026-12-01T22:55:38.0Z",
     "titleText": "Tech-News",
-    "mainText": "Aus der Tech-Welt: GTA VI auf dem Mac: Erste Experimente mit mickriger Framerate. Ein Open-Source-Projekt bringt die Xbox-Version von GTA VI mittels Rosetta 2, CrossOver Wine und D3DMetal auf Apple-Silicon-Macs – spielbar ist es noch nicht. (heise online.) Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard. Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature. (TechCrunch.) Amazon will Nvidias KI-Beschleunigern Konkurrenz machen. AWS verkauft ab Ende 2027 eigene KI-Chips an externe Kunden. (heise online.) This startup uses AI to predict building and bridge collapses from space. Caelus Space uses AI and satellite images to detect tiny structural shifts (TechCrunch.)",
+    "mainText": "Aus der Tech-Welt: ePA: Patienten staunen über manche Einträge. Falsche Diagnosen und nie erbrachte Behandlungen tauchen in Patientenakten auf. (heise online.) Bolt moves in as Bird pulls scooters from dozens of cities. Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. (TechCrunch.) Top 10: Die beste Starthilfe-Powerbank im Test – jeder sollte eine haben. Autobatterie leer? (heise online.) There’s a lot of open-source robotics data all of a sudden. One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots. (TechCrunch.)",
     "redirectionUrl": "https://techcrunch.com/"
   },
   {
-    "uid": "urn:uid:daniels-tech-briefing:2026-11-30:2",
-    "updateDate": "2026-11-30T15:53:45.0Z",
+    "uid": "urn:uid:daniels-tech-briefing:2026-12-01:2",
+    "updateDate": "2026-12-01T22:55:38.0Z",
     "titleText": "Techno und DJ-News",
-    "mainText": "Neues aus der Szene: The Chemical Brothers, Ben UFO, sim0ne, more announced for All Points East 2027. The Streets, The Avalanches and Kelly Lee Owens will also perform at London's Victoria Park next summer (DJ Mag.) Damon Albarn voices free audio tour at new London Museum. He’s amongst six famous London faces to showcase items in the exhibition (Mixmag.) Tomorrowland Thailand’s 2026 set times are here. The festival brand heads to Pattaya for the first time next month (DJ Mag.) Substance incident at Don Toliver show linked to robberies, Manchester Police believe. Police confirmed that there were nine reports of jewellery being stolen at the Co-op Live Arena show (Mixmag.)",
+    "mainText": "Neues aus der Szene: James T. Russell, inventor who pioneered CD technology, dies aged 95. His work on optical digital recording in the ’60s helped pave the way for the commercial CD (DJ Mag.) New documentary explores the link between cocaine use and male suicide. Cocaethylene, which is created in the liver through combined use of alcohol and cocaine, is thought to put users at greater risk of sudden cardiac arrest (Mixmag.) Tomorrowland’s UNITY returns to Sphere for Super Bowl Weekend 2027. UNITY returns to the sphere on 12th and 13th February with ZHU, Alok and Maddix already confirmed as headliners (DJ Mag.) “Time capsule” of posts from '00s grime and dubstep forum RWD unearthed. Over 176,000 posts shared on the forum between 2001 and 2009 have been restored and shared (Mixmag.)",
     "redirectionUrl": "https://djmag.com/"
   }
 ]
