@@ -1,21 +1,21 @@
 [
   {
-    "uid": "urn:uid:daniels-tech-briefing:2026-12-05:0",
-    "updateDate": "2026-12-05T13:34:05.0Z",
+    "uid": "urn:uid:daniels-tech-briefing:2026-12-06:0",
+    "updateDate": "2026-12-06T13:47:12.0Z",
     "titleText": "KI-News",
-    "mainText": "Die wichtigsten KI-Meldungen: Minimax M4: Neues offenes Frontier-Modell aus China läuft auf Huawei-Chips. Minimax stellt mit M4 ein KI-Modell mit 2,74 Billionen Parametern vor, das auf chinesischen Chips von Huawei läuft und im Benchmark mit Kimi K3.1 Pro … (The Decoder.) In new SEC filing, Nvidia faults its own bosses as Huang probe continues. Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\" (TechCrunch AI.) Nach OpenAI teilt auch Anthropic Forschungsmetrik für internen Fortschritt. Anthropic legt erstmals seine interne Kurve zum Trainingsverlust offen und reagiert damit auf OpenAIs Vorstoß für gemeinsame KI‑Sicherheitsgrenzen. (The Decoder.) OpenAI’s annualized revenue reportedly hovers at $50B. Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be … (TechCrunch AI.) OpenAI widerspricht Gerüchten über einen Durchbruch, der gängige Verschlüsselung bedrohen könnte. Martin Shkreli behauptet, OpenAI habe US-Geheimdiensten einen Beweis für P=BQP gemeldet – ein Ergebnis, das die Sicherheit von Kryptomärkten infrage stellen … (The Decoder.)",
+    "mainText": "Die wichtigsten KI-Meldungen: US-Zwischenwahlen 2026: Jeder fünfte Claude-Nutzer führte mindestens ein politisches Gespräch. Anthropic hat ausgewertet, wie intensiv US-Nutzer Claude.ai rund um die Zwischenwahlen 2026 für politische Fragen nutzten. (The Decoder.) OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’. OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies. (TechCrunch AI.) Der KI-Riemann-Beweis ist \"ein Moment enormer historischer Signifikanz\", aber Menschen müssen ihn verstehen. Das Clay Mathematics Institute stuft den formal verifizierten Riemann-Beweis von Anthropic-Forscher Levent Alpöge als historisch ein – verweigert aber vorerst … (The Decoder.) YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts. YouTube stopped short of removing or fully demonetizing AI-generated music. (TechCrunch AI.) KI-Detektor Pangram versagt ausgerechnet dort, wo Menschen und KI zusammenarbeiten. Pangram-CEO Max Spero warnt selbst davor, seinem KI-Detektor blind zu vertrauen: Bei Mischtexten aus menschlicher und KI-Arbeit stuft das System nur 65 Prozent … (The Decoder.)",
     "redirectionUrl": "https://the-decoder.de/"
   },
   {
-    "uid": "urn:uid:daniels-tech-briefing:2026-12-05:1",
-    "updateDate": "2026-12-05T13:34:05.0Z",
+    "uid": "urn:uid:daniels-tech-briefing:2026-12-06:1",
+    "updateDate": "2026-12-06T13:47:12.0Z",
     "titleText": "Tech-News",
-    "mainText": "Aus der Tech-Welt: Nvidia verschiebt Quartalsbericht, Trump distanziert sich. Die Unterlagen für das letzte Quartal will Nvidia erst später bei der Börsenaufsicht abgeben. (heise online.) Yo is back to remind us of a time when the internet was fun. Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more. (TechCrunch.) 40C3: Veranstalter verkaufen weitere Tickets. Der CCC wendet sich mit einer weiteren 40C3-Ticketverkaufsrunde an die Community – und einer Entschuldigung. (heise online.) TSMC adds $100B to Arizona factory because everyone is thirsty for chips. You want chips? (TechCrunch.)",
+    "mainText": "Aus der Tech-Welt: heise+ | Cyber-Risiko Lieferkette: Pflichten und Absicherung im Überblick. KI-gestützte Cyberangriffe über Zulieferer setzen Unternehmen unter Zeitdruck: zahlreiche Melde- und Dokumentationspflichten greifen sofort. (heise online.) XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package. The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors. (TechCrunch.) heise-Angebot: Neue Mac & i: iOS-Freeware, Mac sichern, CarPlay, Finder-Tipps und Touch-MacBook. Viele Tests und Tipps zu iPhone, Mac und anderen Geräten aus der Apple-Welt liefert die Mac & i 1/2027. (heise online.) Jensen Huang does not recall. Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony. (TechCrunch.)",
     "redirectionUrl": "https://techcrunch.com/"
   },
   {
-    "uid": "urn:uid:daniels-tech-briefing:2026-12-05:2",
-    "updateDate": "2026-12-05T13:34:05.0Z",
+    "uid": "urn:uid:daniels-tech-briefing:2026-12-06:2",
+    "updateDate": "2026-12-06T13:47:12.0Z",
     "titleText": "Techno und DJ-News",
     "mainText": "Neues aus der Szene: Listen to Michael Caine’s cult 2007 chill-out compilation, ‘Cained’. The late actor was a self-confessed secret DJ (DJ Mag.) 15 key Infinite Machine releases selected by WOLF. The pioneering label's founder. (Mixmag.) Daft Punk’s ‘One More Time’ soundtracks level in new Rayman Legends Reborn game. The duo's hit 2000 single recently passed the one billion mark on Spotify (DJ Mag.) Fort X Festival to take over Slovenian castle for debut edition. HAAi, Âme, Ben UFO, Chloé Caillet and DESIREE are set to perform at the festival's inagural edition next September (Mixmag.)",
     "redirectionUrl": "https://djmag.com/"
