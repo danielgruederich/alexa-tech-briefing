@@ -1,23 +1,23 @@
 [
   {
-    "uid": "urn:uid:daniels-tech-briefing:2026-12-10:0",
-    "updateDate": "2026-12-10T19:57:16.0Z",
+    "uid": "urn:uid:daniels-tech-briefing:2026-12-11:0",
+    "updateDate": "2026-12-11T21:09:55.0Z",
     "titleText": "KI-News",
-    "mainText": "Die wichtigsten KI-Meldungen: Black Forest Labs überträgt sein Flux-Verfahren auf Text und zeigt erstes Sprachmodell. Black Forest Labs veröffentlicht mit Flung 8B sein erstes Sprachmodell, aufgebaut wie ein Bildgenerator, der Text aus Rauschen formt, statt Wort für Wort zu … (The Decoder.) Gemini in Chrome can now automatically apply saved AI skills. You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions. (TechCrunch AI.) UK-Gericht urteilt: KI-Modellgewichte sind keine rechtswidrige Kopie. Getty Images verliert seine Berufung im britischen Urheberrechtsstreit gegen Stability AI. (The Decoder.) Instinct brings its AI agent to Google Messages with RCS support. The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download. (TechCrunch AI.) Forscher findet mit Claudes Hilfe in nur fünf Stunden einen neuen Zwergplaneten-Kandidaten in öffentlichen Daten. Ein Forscher entdeckte mithilfe von Anthropics Claude Fable 5.2 in unter fünf Stunden einen Zwergplaneten-Kandidaten in öffentlichen Astronomie-Archiven. (The Decoder.)",
+    "mainText": "Die wichtigsten KI-Meldungen: OpenAI startet GPT-6.3 Astra mit stärkeren Multimedia-Fähigkeiten. OpenAI veröffentlicht mit GPT-6.3 Astra nicht mal einen Monat nach dem Vorgänger das nächste Modell-Update. (The Decoder.) SpaceX is building a 64-foot wall around its data center. Will it stop complaints?. SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. (TechCrunch AI.) KI-Takeoff bis 2029: Anthropic-Papier zeichnet extreme Szenarien – und relativiert sie sofort wieder. Fünf Ökonomen von Anthropic und ein Stanford-Professor haben die jüngste Beschleunigung von KI-Fortschritten mit einem Wirtschaftsmodell durchgerechnet. (The Decoder.) SpaceX-inspired heat pump startup raises $320M to cool data centers. Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power. (TechCrunch AI.) KI-Bildgenerator Midjourney meldet sich mit großem V9-Update zurück. Midjourney stellt alle Nutzer auf das neue Bildmodell V9 um: Es verarbeitet längere Prompts, erzeugt Typografie und Diagramme und bringt einen Thinking-Modus … (The Decoder.)",
     "redirectionUrl": "https://the-decoder.de/"
   },
   {
-    "uid": "urn:uid:daniels-tech-briefing:2026-12-10:1",
-    "updateDate": "2026-12-10T19:57:16.0Z",
+    "uid": "urn:uid:daniels-tech-briefing:2026-12-11:1",
+    "updateDate": "2026-12-11T21:09:55.0Z",
     "titleText": "Tech-News",
-    "mainText": "Aus der Tech-Welt: Canon, Polaroid oder Instax: Welcher Fotodrucker fürs Handy am schönsten druckt. Ein Fotodrucker fürs Handy macht aus Smartphone-Fotos wieder echte Bilder zum Anfassen. (heise online.) Allstate’s website is down again, while agents complain of continued outages. Allstate's tech outage continues, as its website goes down again. (TechCrunch.) DHL meldet illegalen Zugriff auf interne Systeme. Pakete und Dienstleistungen sind weitergelaufen, doch Unbefugte haben auf interne Daten zugegriffen. (heise online.) Google updates its shopping protocol to let users buy directly from YouTube ads. Users will be able to check out from YouTube mobile and TV in the U.S. (TechCrunch.)",
+    "mainText": "Aus der Tech-Welt: Die besten Mini-Bluetooth-Lautsprecher im Test: Preistipp für 20 Euro. Klein, leicht und überraschend laut: Wir zeigen die besten Mini-Bluetooth-Lautsprecher aus unseren Tests. (heise online.) Anthropic co-founder Tom Brown is giving kids a piece of the AI boom. Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders. (TechCrunch.) Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger. Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich. (heise online.) Threads gets its own version of Instagram’s ‘Close Friends’. Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people. (TechCrunch.)",
     "redirectionUrl": "https://techcrunch.com/"
   },
   {
-    "uid": "urn:uid:daniels-tech-briefing:2026-12-10:2",
-    "updateDate": "2026-12-10T19:57:16.0Z",
+    "uid": "urn:uid:daniels-tech-briefing:2026-12-11:2",
+    "updateDate": "2026-12-11T21:09:55.0Z",
     "titleText": "Techno und DJ-News",
-    "mainText": "Neues aus der Szene: Riria announces four-week Phonox residency for 2027. The Tokyo-born, London-based DJ will play the club every Friday in March (DJ Mag.) Mixmag's Artists To Watch In 2027. Big things coming soon (Mixmag.) Barack Obama shares 2026 tracks of the year list, featuring Kelela, Tinashe, D'Angelo, more. The former US president has shared his favourite music on social media as an annual tradition since 2015 (DJ Mag.) South Korean culture minister pledges to lift \"dancing ban\" for music venues. Venues that also serve food are currently prohibited from allowing dancing under the country's licensing laws (Mixmag.)",
+    "mainText": "Neues aus der Szene: Live music and club culture photography exhibition from Khroma Collective takes place this weekend. Khroma Collective, founded in 2018 by Rob Jones and Jake Davis, have worked with festivals such as We Out Here (DJ Mag.) Music video company Vevo to shut down in 2027. The brand will cease operations in March 2027 after 17 years (Mixmag.) Amelie Lens celebrates birth of second child: \"Welcome to this world my baby girl Emi\". Congratulations to Amelie and her partner Sam! (DJ Mag.) The standout electronic music gear and tech trends of 2026. A selective snapshot of 2026 through electronic music software and hardware (Mixmag.)",
     "redirectionUrl": "https://djmag.com/"
   }
 ]
